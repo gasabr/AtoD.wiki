@@ -17,5 +17,3 @@ I wanted to learn some SQLAlchemy and choose it for ORM which is used instead of
 All the information is structured in classes and classes are organised in following way: there are 2 interfaces (I call them so): Member and Group.
 #### Member
 The descendant of this class contains information about single member of some matter (hero, ability, item). It has only 2 necessary fields: `id` and `model`. Everything in the game has id, so it is stored and the model is one of the 'models/' to which some queries about this objects will be send.
-
-## Difficulties
